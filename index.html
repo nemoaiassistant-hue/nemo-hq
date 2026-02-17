@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nemo HQ - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🦔 Nemo HQ</h1>
+            <p class="subtitle">Nima's Business Command Center</p>
+            <p class="last-updated">Last updated: <span id="lastUpdated">Loading...</span></p>
+        </header>
+
+        <!-- System Status -->
+        <section class="card">
+            <h2>⚙️ System Status</h2>
+            <div class="status-grid">
+                <div class="status-item">
+                    <span class="label">Gateway</span>
+                    <span class="value status-ok">● Online</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">OpenClaw Version</span>
+                    <span class="value">2026.2.15</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Runtime Mode</span>
+                    <span class="value">direct</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Exec Tool</span>
+                    <span class="value status-ok">● Working</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- LLM Model -->
+        <section class="card">
+            <h2>🧠 LLM Model</h2>
+            <div class="model-info">
+                <div class="model-name">minimax-m2.5:cloud</div>
+                <div class="model-details">
+                    <span>Provider: Ollama</span>
+                    <span>Context: 131k tokens</span>
+                    <span>Max Output: 16k tokens</span>
+                </div>
+            </div>
+            <div class="token-usage">
+                <h3>📊 Token Usage (Current Session)</h3>
+                <div class="usage-bar">
+                    <div class="usage-fill" id="contextUsage" style="width: 35%"></div>
+                </div>
+                <div class="usage-labels">
+                    <span>46k / 131k tokens (35%)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Messaging -->
+        <section class="card">
+            <h2>💬 Messaging Systems</h2>
+            <div class="status-grid">
+                <div class="status-item">
+                    <span class="label">Telegram</span>
+                    <span class="value status-ok">● Connected</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Allowed User</span>
+                    <span class="value">Nima (136482734)</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Group Policy</span>
+                    <span class="value">Allowlist</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Pipeline -->
+        <section class="card">
+            <h2>🚀 Projects Pipeline</h2>
+            <table class="pipeline-table">
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Status</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cloud Hak Website</td>
+                        <td><span class="badge badge-live">Live</span></td>
+                        <td>AI agency landing page - github.io</td>
+                    </tr>
+                    <tr>
+                        <td>Nemo HQ Dashboard</td>
+                        <td><span class="badge badge-building">Building</span></td>
+                        <td>This dashboard</td>
+                    </tr>
+                    <tr>
+                        <td>Airway Clinic</td>
+                        <td><span class="badge badge-pending">Pending</span></td>
+                        <td>Healthcare business - Sweden</td>
+                    </tr>
+                    <tr>
+                        <td>Altri Medical</td>
+                        <td><span class="badge badge-pending">Pending</span></td>
+                        <td>Medical company - UK</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Skills -->
+        <section class="card">
+            <h2>🛠 Installed Skills</h2>
+            <div class="skills-list">
+                <div class="skill-item">
+                    <span class="skill-name">github</span>
+                    <span class="skill-desc">Interact with GitHub using gh CLI</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">healthcheck</span>
+                    <span class="skill-desc">Host security hardening</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">weather</span>
+                    <span class="skill-desc">Weather forecasts</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="card">
+            <h2>🔗 Quick Links</h2>
+            <div class="links-grid">
+                <a href="https://github.com/nemoaiassistant-hue" target="_blank" class="link-btn">
+                    📂 GitHub
+                </a>
+                <a href="https://nemoaiassistant-hue.github.io/cloud-hak/" target="_blank" class="link-btn">
+                    ☁️ Cloud Hak Site
+                </a>
+                <a href="https://github.com/nemoaiassistant-hue/nemo-hq" target="_blank" class="link-btn">
+                    🏠 HQ Repo
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>🦔 Nemo - Your AI Business Assistant</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
